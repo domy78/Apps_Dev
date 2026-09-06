@@ -1,0 +1,464 @@
+[
+  {
+    "book": "Genesis",
+    "slug": "genesis",
+    "order": 1,
+    "chapterCount": 50,
+    "testament": "OT"
+  },
+  {
+    "book": "Exodus",
+    "slug": "exodus",
+    "order": 2,
+    "chapterCount": 40,
+    "testament": "OT"
+  },
+  {
+    "book": "Leviticus",
+    "slug": "leviticus",
+    "order": 3,
+    "chapterCount": 27,
+    "testament": "OT"
+  },
+  {
+    "book": "Numbers",
+    "slug": "numbers",
+    "order": 4,
+    "chapterCount": 36,
+    "testament": "OT"
+  },
+  {
+    "book": "Deuteronomy",
+    "slug": "deuteronomy",
+    "order": 5,
+    "chapterCount": 34,
+    "testament": "OT"
+  },
+  {
+    "book": "Joshua",
+    "slug": "joshua",
+    "order": 6,
+    "chapterCount": 24,
+    "testament": "OT"
+  },
+  {
+    "book": "Judges",
+    "slug": "judges",
+    "order": 7,
+    "chapterCount": 21,
+    "testament": "OT"
+  },
+  {
+    "book": "Ruth",
+    "slug": "ruth",
+    "order": 8,
+    "chapterCount": 4,
+    "testament": "OT"
+  },
+  {
+    "book": "1 Samuel",
+    "slug": "1-samuel",
+    "order": 9,
+    "chapterCount": 31,
+    "testament": "OT"
+  },
+  {
+    "book": "2 Samuel",
+    "slug": "2-samuel",
+    "order": 10,
+    "chapterCount": 24,
+    "testament": "OT"
+  },
+  {
+    "book": "1 Kings",
+    "slug": "1-kings",
+    "order": 11,
+    "chapterCount": 22,
+    "testament": "OT"
+  },
+  {
+    "book": "2 Kings",
+    "slug": "2-kings",
+    "order": 12,
+    "chapterCount": 25,
+    "testament": "OT"
+  },
+  {
+    "book": "1 Chronicles",
+    "slug": "1-chronicles",
+    "order": 13,
+    "chapterCount": 29,
+    "testament": "OT"
+  },
+  {
+    "book": "2 Chronicles",
+    "slug": "2-chronicles",
+    "order": 14,
+    "chapterCount": 36,
+    "testament": "OT"
+  },
+  {
+    "book": "Ezra",
+    "slug": "ezra",
+    "order": 15,
+    "chapterCount": 10,
+    "testament": "OT"
+  },
+  {
+    "book": "Nehemiah",
+    "slug": "nehemiah",
+    "order": 16,
+    "chapterCount": 13,
+    "testament": "OT"
+  },
+  {
+    "book": "Esther",
+    "slug": "esther",
+    "order": 17,
+    "chapterCount": 10,
+    "testament": "OT"
+  },
+  {
+    "book": "Job",
+    "slug": "job",
+    "order": 18,
+    "chapterCount": 42,
+    "testament": "OT"
+  },
+  {
+    "book": "Psalms",
+    "slug": "psalms",
+    "order": 19,
+    "chapterCount": 150,
+    "testament": "OT"
+  },
+  {
+    "book": "Proverbs",
+    "slug": "proverbs",
+    "order": 20,
+    "chapterCount": 31,
+    "testament": "OT"
+  },
+  {
+    "book": "Ecclesiastes",
+    "slug": "ecclesiastes",
+    "order": 21,
+    "chapterCount": 12,
+    "testament": "OT"
+  },
+  {
+    "book": "Song of Solomon",
+    "slug": "song-of-solomon",
+    "order": 22,
+    "chapterCount": 8,
+    "testament": "OT"
+  },
+  {
+    "book": "Isaiah",
+    "slug": "isaiah",
+    "order": 23,
+    "chapterCount": 66,
+    "testament": "OT"
+  },
+  {
+    "book": "Jeremiah",
+    "slug": "jeremiah",
+    "order": 24,
+    "chapterCount": 52,
+    "testament": "OT"
+  },
+  {
+    "book": "Lamentations",
+    "slug": "lamentations",
+    "order": 25,
+    "chapterCount": 5,
+    "testament": "OT"
+  },
+  {
+    "book": "Ezekiel",
+    "slug": "ezekiel",
+    "order": 26,
+    "chapterCount": 48,
+    "testament": "OT"
+  },
+  {
+    "book": "Daniel",
+    "slug": "daniel",
+    "order": 27,
+    "chapterCount": 12,
+    "testament": "OT"
+  },
+  {
+    "book": "Hosea",
+    "slug": "hosea",
+    "order": 28,
+    "chapterCount": 14,
+    "testament": "OT"
+  },
+  {
+    "book": "Joel",
+    "slug": "joel",
+    "order": 29,
+    "chapterCount": 3,
+    "testament": "OT"
+  },
+  {
+    "book": "Amos",
+    "slug": "amos",
+    "order": 30,
+    "chapterCount": 9,
+    "testament": "OT"
+  },
+  {
+    "book": "Obadiah",
+    "slug": "obadiah",
+    "order": 31,
+    "chapterCount": 1,
+    "testament": "OT"
+  },
+  {
+    "book": "Jonah",
+    "slug": "jonah",
+    "order": 32,
+    "chapterCount": 4,
+    "testament": "OT"
+  },
+  {
+    "book": "Micah",
+    "slug": "micah",
+    "order": 33,
+    "chapterCount": 7,
+    "testament": "OT"
+  },
+  {
+    "book": "Nahum",
+    "slug": "nahum",
+    "order": 34,
+    "chapterCount": 3,
+    "testament": "OT"
+  },
+  {
+    "book": "Habakkuk",
+    "slug": "habakkuk",
+    "order": 35,
+    "chapterCount": 3,
+    "testament": "OT"
+  },
+  {
+    "book": "Zephaniah",
+    "slug": "zephaniah",
+    "order": 36,
+    "chapterCount": 3,
+    "testament": "OT"
+  },
+  {
+    "book": "Haggai",
+    "slug": "haggai",
+    "order": 37,
+    "chapterCount": 2,
+    "testament": "OT"
+  },
+  {
+    "book": "Zechariah",
+    "slug": "zechariah",
+    "order": 38,
+    "chapterCount": 14,
+    "testament": "OT"
+  },
+  {
+    "book": "Malachi",
+    "slug": "malachi",
+    "order": 39,
+    "chapterCount": 4,
+    "testament": "OT"
+  },
+  {
+    "book": "Matthew",
+    "slug": "matthew",
+    "order": 40,
+    "chapterCount": 28,
+    "testament": "NT"
+  },
+  {
+    "book": "Mark",
+    "slug": "mark",
+    "order": 41,
+    "chapterCount": 16,
+    "testament": "NT"
+  },
+  {
+    "book": "Luke",
+    "slug": "luke",
+    "order": 42,
+    "chapterCount": 24,
+    "testament": "NT"
+  },
+  {
+    "book": "John",
+    "slug": "john",
+    "order": 43,
+    "chapterCount": 21,
+    "testament": "NT"
+  },
+  {
+    "book": "Acts",
+    "slug": "acts",
+    "order": 44,
+    "chapterCount": 28,
+    "testament": "NT"
+  },
+  {
+    "book": "Romans",
+    "slug": "romans",
+    "order": 45,
+    "chapterCount": 16,
+    "testament": "NT"
+  },
+  {
+    "book": "1 Corinthians",
+    "slug": "1-corinthians",
+    "order": 46,
+    "chapterCount": 16,
+    "testament": "NT"
+  },
+  {
+    "book": "2 Corinthians",
+    "slug": "2-corinthians",
+    "order": 47,
+    "chapterCount": 13,
+    "testament": "NT"
+  },
+  {
+    "book": "Galatians",
+    "slug": "galatians",
+    "order": 48,
+    "chapterCount": 6,
+    "testament": "NT"
+  },
+  {
+    "book": "Ephesians",
+    "slug": "ephesians",
+    "order": 49,
+    "chapterCount": 6,
+    "testament": "NT"
+  },
+  {
+    "book": "Philippians",
+    "slug": "philippians",
+    "order": 50,
+    "chapterCount": 4,
+    "testament": "NT"
+  },
+  {
+    "book": "Colossians",
+    "slug": "colossians",
+    "order": 51,
+    "chapterCount": 4,
+    "testament": "NT"
+  },
+  {
+    "book": "1 Thessalonians",
+    "slug": "1-thessalonians",
+    "order": 52,
+    "chapterCount": 5,
+    "testament": "NT"
+  },
+  {
+    "book": "2 Thessalonians",
+    "slug": "2-thessalonians",
+    "order": 53,
+    "chapterCount": 3,
+    "testament": "NT"
+  },
+  {
+    "book": "1 Timothy",
+    "slug": "1-timothy",
+    "order": 54,
+    "chapterCount": 6,
+    "testament": "NT"
+  },
+  {
+    "book": "2 Timothy",
+    "slug": "2-timothy",
+    "order": 55,
+    "chapterCount": 4,
+    "testament": "NT"
+  },
+  {
+    "book": "Titus",
+    "slug": "titus",
+    "order": 56,
+    "chapterCount": 3,
+    "testament": "NT"
+  },
+  {
+    "book": "Philemon",
+    "slug": "philemon",
+    "order": 57,
+    "chapterCount": 1,
+    "testament": "NT"
+  },
+  {
+    "book": "Hebrews",
+    "slug": "hebrews",
+    "order": 58,
+    "chapterCount": 13,
+    "testament": "NT"
+  },
+  {
+    "book": "James",
+    "slug": "james",
+    "order": 59,
+    "chapterCount": 5,
+    "testament": "NT"
+  },
+  {
+    "book": "1 Peter",
+    "slug": "1-peter",
+    "order": 60,
+    "chapterCount": 5,
+    "testament": "NT"
+  },
+  {
+    "book": "2 Peter",
+    "slug": "2-peter",
+    "order": 61,
+    "chapterCount": 3,
+    "testament": "NT"
+  },
+  {
+    "book": "1 John",
+    "slug": "1-john",
+    "order": 62,
+    "chapterCount": 5,
+    "testament": "NT"
+  },
+  {
+    "book": "2 John",
+    "slug": "2-john",
+    "order": 63,
+    "chapterCount": 1,
+    "testament": "NT"
+  },
+  {
+    "book": "3 John",
+    "slug": "3-john",
+    "order": 64,
+    "chapterCount": 1,
+    "testament": "NT"
+  },
+  {
+    "book": "Jude",
+    "slug": "jude",
+    "order": 65,
+    "chapterCount": 1,
+    "testament": "NT"
+  },
+  {
+    "book": "Revelation",
+    "slug": "revelation",
+    "order": 66,
+    "chapterCount": 22,
+    "testament": "NT"
+  }
+]

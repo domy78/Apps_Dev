@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bible Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#reader">Skip to reading</a>
+
+<header class="topbar">
+  <button id="menuToggle" class="icon-btn" aria-label="Toggle book list" aria-expanded="false" aria-controls="sidebar">☰</button>
+  <h1>Bible <span class="version">KJV</span></h1>
+  <form id="searchForm" class="search-form" role="search">
+    <input id="searchInput" type="search" placeholder="Search verses…" aria-label="Search verses" autocomplete="off">
+    <button type="submit" class="icon-btn" aria-label="Search">🔍</button>
+  </form>
+</header>
+
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Books of the Bible">
+    <div class="testament-block">
+      <h2>Old Testament</h2>
+      <ul id="otList" class="book-list"></ul>
+    </div>
+    <div class="testament-block">
+      <h2>New Testament</h2>
+      <ul id="ntList" class="book-list"></ul>
+    </div>
+  </nav>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <main id="reader" class="reader">
+    <div id="chapterNav" class="chapter-nav" hidden>
+      <button id="prevChapter" class="nav-btn" aria-label="Previous chapter">‹ Prev</button>
+      <div class="chapter-picker">
+        <span id="currentBook">Genesis</span>
+        <select id="chapterSelect" aria-label="Select chapter"></select>
+      </div>
+      <button id="nextChapter" class="nav-btn" aria-label="Next chapter">Next ›</button>
+    </div>
+
+    <div id="content" class="content">
+      <div class="welcome">
+        <h2>Welcome</h2>
+        <p>Select a book from the list to begin reading, or search for a word or phrase above.</p>
+        <p class="hint">Tip: use the menu icon on small screens to browse books.</p>
+      </div>
+    </div>
+
+    <div id="searchResults" class="search-results" hidden></div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p>Text: King James Version (public domain). Data via
+    <a href="https://github.com/aruljohn/Bible-kjv" target="_blank" rel="noopener">aruljohn/Bible-kjv</a>.
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
